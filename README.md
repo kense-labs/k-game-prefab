@@ -1,6 +1,6 @@
 # k-game-prefab
 
-K1525 · 实体预制模板 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1525 · 实体预制模板 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 实体预制体模板实例化器，校验非空组件掩码、实例数量与世界剩余实体预算，原子拒绝超额实例化。
 
@@ -11,7 +11,7 @@ K1525 · 实体预制模板 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import game_prefab;`：
 
 ```sh
-k add kense-labs/k-game-prefab --version "^0.1.0"
+k add kense-labs/k-game-prefab --version "^0.1.1"
 k lock
 k audit
 ```
