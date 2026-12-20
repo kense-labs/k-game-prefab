@@ -1,7 +1,7 @@
 namespace game_prefab;
 
 import std;
-import .internal.core;
+import .internal.game_prefab_core;
 
 struct PrefabSpec {
     component_mask:   i64 = 7,
@@ -40,6 +40,6 @@ fn instantiate(req: PrefabSpec&) -> InstantiateResult {
         ok:                  true,
         rc:                  0,
         spawned_entities:    total_entities,
-        components_per_node: core::count_components(req.component_mask),
+        components_per_node: game_prefab_core::count_components(req.component_mask),
     };
 }

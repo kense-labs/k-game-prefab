@@ -1,4 +1,4 @@
-namespace core;
+namespace game_prefab_core;
 
 import std;
 
