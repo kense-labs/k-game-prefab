@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 实体预制体模板实例化器，校验非空组件掩码、实例数量与世界剩余实体预算，原子拒绝超额实例化。",
+  "domain": "组件掩码、请求实例数与剩余实体预算共 24 组预制体实例化验证。",
+  "mutant": [
+    "    if total_entities > req.available_slots {",
+    "    if total_entities > req.available_slots + 10 {"
+  ]
+}
