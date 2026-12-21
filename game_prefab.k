@@ -17,7 +17,7 @@ struct InstantiateResult {
     components_per_node: i64  = 0,
 }
 
-fn prefab_diagnostic(rc: i64) -> const u8[:] {
+inline fn prefab_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_prefab_definition"; }
     if rc == 2 { return "invalid_instance_count"; }
@@ -25,7 +25,7 @@ fn prefab_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn instantiate(req: PrefabSpec&) -> InstantiateResult {
+inline fn instantiate(req: PrefabSpec&) -> InstantiateResult {
     if req.component_mask <= 0 || req.nodes_per_prefab <= 0 {
         return InstantiateResult { ok: false, rc: 1, .. };
     }
